@@ -1,6 +1,6 @@
 # Security
 
-EverArk is an early experiment (Xahau testnet only). Do not use it to protect real value yet.
+EverArk is an early experiment. Its only mainnet use so far is one demonstration with demo state (2026-09-07). Do not use it to protect real value yet.
 
 ## Reporting a vulnerability
 Report privately, not in a public issue. Email the maintainer at dane@kairovault.com with a description and,
@@ -20,5 +20,6 @@ any public disclosure.
   `redteam/RT-prepublish-2026-09-07.md` for the adversarial pass.
 
 ## Out of scope (current release)
-- Mainnet use. Genuine independent-host shard custody (not yet proven; harness in `scripts/`). Secret management /
+- Mainnet use with real value. Independent-host shard custody beyond the single 2026-09-07 demonstration (demo
+  state; 4 of 6 hosts served; see `DISTRIBUTED_RUN_2026-09-07.md`). Secret management /
   key custody. Denial-of-service beyond the built-in `n*blk <= 64 MiB` recovery cap.
