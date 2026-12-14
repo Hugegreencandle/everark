@@ -1,7 +1,7 @@
 {
   "name": "everark",
   "version": "0.2.0",
-  "description": "Immortal state + resurrection for Evernode dApps: erasure-code encrypted state into n shards (any k recover), anchor a compact root on Xahau, resurrect byte-exact after total death. Early experiment, testnet only.",
+  "description": "Recoverable state + resurrection for Evernode dApps: erasure-code encrypted state into n shards (any k recover), anchor a compact root on Xahau, resurrect byte-exact after losing every running instance. Early experiment; demonstrated with demo state only.",
   "main": "src/everark-core.mjs",
   "type": "commonjs",
   "directories": {

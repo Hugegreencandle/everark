@@ -1,7 +1,7 @@
 # EverArk
 
-Immortal state + resurrection for Evernode dApps. Erasure-code a dApp's encrypted state into n shards
-(any k of n recover), anchor a 74-byte root on Xahau, resurrect byte-exact after total death, fail-closed
+Recoverable state + resurrection for Evernode dApps. Erasure-code a dApp's encrypted state into n shards
+(any k of n recover), anchor a 74-byte root on Xahau, resurrect byte-exact after losing every running instance, fail-closed
 against forged, tampered, or insufficient inputs.
 
 ![EverArk resurrection demo: a dApp is checkpointed, every instance and 3 of 6 shards are destroyed, and it rebuilds byte-exact from the anchor](media/everark-demo.gif)
@@ -10,7 +10,7 @@ against forged, tampered, or insufficient inputs.
 Early experiment, not a product. The core library is covered by the tests. The headline claim — byte-exact
 resurrection from **genuinely independent Evernode hosts** — was demonstrated on **Xahau mainnet on
 2026-09-07**: shards on independent third-party hosts (GB/NZ/AU/US), rebuilt byte-exact from a k=3-of-n
-subset after the other hosts were gone, with the 75-byte root anchored on mainnet (tx `9D0D2679…`). That run
+subset, with the 75-byte root anchored on mainnet (tx `9D0D2679…`). That run
 used **demo application state and a sample data key** over short paid leases (4 of 6 hosts served, meeting the
 k=3 threshold) — a **self-issued worked example, not a paid third-party audit and not real user funds**. The
 earlier testnet demo splits shards as local files. Details + reproducibility: certificate and run log below.
